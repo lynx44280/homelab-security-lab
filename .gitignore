@@ -1,0 +1,33 @@
+# Sensitive Files
+
+.env
+*.pem
+*.key
+*.ovpn
+
+# Logs
+
+*.log
+
+# Temporary Files
+
+*.tmp
+*.swp
+
+# Bash History
+
+.bash_history
+
+# VirtualBox files
+
+*.vdi
+*.vbox
+*.vbox-prev
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+
+
